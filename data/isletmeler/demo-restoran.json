@@ -1,0 +1,64 @@
+{
+  "slug": "demo-restoran",
+  "isim": "Lezzet Durağı",
+  "slogan": "Evinizin sıcaklığı, mutfağımızın lezzeti",
+  "logo_emoji": "🍽️",
+  "iletisim": {
+    "telefon": "0212 555 44 33",
+    "email": "info@lezzetduragi.com",
+    "adres": "Bağcılar Mah. Lezzet Sokak No:12, Kadıköy / İstanbul",
+    "google_maps": "https://maps.google.com"
+  },
+  "calisma_saatleri": {
+    "hafta_ici": "11:00 - 22:00",
+    "cumartesi": "10:00 - 23:00",
+    "pazar": "10:00 - 21:00",
+    "not": "Mutfak kapanmadan 30 dakika önce son sipariş alınır."
+  },
+  "menu": {
+    "corbalar": [
+      { "isim": "Mercimek Çorbası", "fiyat": 85 },
+      { "isim": "Ezogelin Çorbası", "fiyat": 85 },
+      { "isim": "Domates Çorbası", "fiyat": 90 }
+    ],
+    "ana_yemekler": [
+      { "isim": "Izgara Köfte (200g)", "fiyat": 220, "aciklama": "Yanında pilav ve salata ile" },
+      { "isim": "Tavuk Şiş", "fiyat": 195, "aciklama": "Yanında pilav ve salata ile" },
+      { "isim": "Kuzu Tandır", "fiyat": 320, "aciklama": "Özel baharatlı, fırın usulü" },
+      { "isim": "Karışık Izgara", "fiyat": 380, "aciklama": "Köfte, şiş tavuk, kanat" },
+      { "isim": "Lahmacun (2 adet)", "fiyat": 120 },
+      { "isim": "Pide (Kıymalı)", "fiyat": 160 }
+    ],
+    "salatalar": [
+      { "isim": "Mevsim Salata", "fiyat": 75 },
+      { "isim": "Çoban Salata", "fiyat": 80 },
+      { "isim": "Gavurdağı Salata", "fiyat": 95 }
+    ],
+    "icecekler": [
+      { "isim": "Ayran", "fiyat": 35 },
+      { "isim": "Kola / Fanta / Sprite", "fiyat": 45 },
+      { "isim": "Su (500ml)", "fiyat": 20 },
+      { "isim": "Türk Çayı", "fiyat": 25 },
+      { "isim": "Türk Kahvesi", "fiyat": 65 }
+    ],
+    "tatlilar": [
+      { "isim": "Sütlaç", "fiyat": 95 },
+      { "isim": "Kazandibi", "fiyat": 95 },
+      { "isim": "Künefe", "fiyat": 145 }
+    ]
+  },
+  "ozel_bilgiler": [
+    "Vejetaryen seçeneklerimiz mevcuttur, sorabilirsiniz.",
+    "Glütensiz ekmek talep üzerine sağlanabilir.",
+    "10 kişi ve üzeri gruplar için önceden rezervasyon önerilir.",
+    "Paket servisimiz yoktur, sadece masa servisi yapılmaktadır.",
+    "Otopark mevcuttur (ücretsiz, 2 saat).",
+    "Kredi kartı kabul edilmektedir."
+  ],
+  "rezervasyon": {
+    "aciklama": "Rezervasyon için telefon veya WhatsApp üzerinden iletişime geçebilirsiniz.",
+    "whatsapp": "0532 555 44 33",
+    "min_kisi": 2,
+    "max_kisi": 30
+  }
+}
